@@ -1,22 +1,10 @@
 ﻿# Advanced Research Paper Assistant
-
-
-
 A Multi-Document Retrieval-Augmented Generation (RAG) application that helps users search, understand, and compare information across multiple research papers.
 
-
-
 ## Overview
-
-
-
 The Advanced Research Paper Assistant allows users to ask natural-language questions across multiple research papers. It retrieves relevant passages using hybrid search, reranks retrieved documents, and generates context-grounded answers with source citations.
 
-
-
-## Key Features
-
-
+## Key Feature
 
 - Multi-PDF document ingestion
 
@@ -45,12 +33,7 @@ The Advanced Research Paper Assistant allows users to ask natural-language quest
 
 
 ## Technology Stack
-
-
-
 | Component | Technology |
-
-|---|---|
 
 | Language | Python |
 
@@ -74,41 +57,28 @@ The Advanced Research Paper Assistant allows users to ask natural-language quest
 
 | Evaluation | RAGAS |
 
-
-
 ## Architecture
+1. Load research papers from PDF files.
 
+2. Extract text and split it into overlapping chunks.
 
+3. Generate embeddings for document chunks.
 
-1\. Load research papers from PDF files.
+4. Store embeddings in ChromaDB.
 
-2\. Extract text and split it into overlapping chunks.
+5. Retrieve relevant passages using vector search and BM25.
 
-3\. Generate embeddings for document chunks.
+6. Combine rankings using Reciprocal Rank Fusion.
 
-4\. Store embeddings in ChromaDB.
+7. Rerank candidates using a Cross-Encoder.
 
-5\. Retrieve relevant passages using vector search and BM25.
+8. Generate grounded answers using an LLM.
 
-6\. Combine rankings using Reciprocal Rank Fusion.
-
-7\. Rerank candidates using a Cross-Encoder.
-
-8\. Generate grounded answers using an LLM.
-
-9\. Return answers with source and page citations.
-
-
+9. Return answers with source and page citations.
 
 ## Project Structure
-
-
-
-```text
-
 Advance\_Research\_paper/
-
-â”œâ”€â”€ backend/
+ backend/
 
 â”‚   â”œâ”€â”€ main.py
 
@@ -150,151 +120,64 @@ Advance\_Research\_paper/
 
 â””â”€â”€ .gitignore
 
-```
-
-
-
 ## Installation
 
-
-
 ### 1. Clone the repository
-
-
-
-```bash
 
 git clone YOUR\_GITHUB\_REPOSITORY\_URL
 
 cd Advance\_Research\_paper
-
-```
-
-
-
 ### 2. Create a virtual environment
-
-
-
-```bash
-
 python -m venv venv
-
-```
-
-
 
 Activate on Windows:
 
-
-
 ```powershell
-
 .\\venv\\Scripts\\Activate.ps1
 
 ```
-
-
-
 ### 3. Install dependencies
-
-
-
-```bash
-
 pip install -r requirements.txt
-
-```
-
-
 
 ### 4. Configure environment variables
 
-
-
 Create a `.env` file in the project root:
-
-
-
 ```env
 
 GROQ\_API\_KEY=your\_groq\_api\_key
 
-```
-
-
-
 Never commit API keys.
 
-
-
 ### 5. Add research papers
-
-
-
 Place your PDF files inside:
-
-
-
 ```text
 
 data/papers/
 
 ```
-
-
-
 ### 6. Run the FastAPI backend
-
-
-
 ```bash
-
 python -m uvicorn backend.main:app --reload
 
 ```
-
-
-
 API documentation:
-
-
 
 ```text
 
 http://127.0.0.1:8000/docs
 
 ```
-
-
-
 ### 7. Run the Streamlit frontend
-
-
-
 Open another terminal:
-
-
-
 ```bash
-
 streamlit run frontend/app.py
 
 ```
-
-
-
 ## Retrieval Evaluation
-
-
 
 The retrieval pipeline was evaluated using a 15-question test dataset.
 
-
-
 | Metric | Result |
-
-|---|---:|
 
 | Hit Rate@5 | 100% |
 
@@ -303,17 +186,9 @@ The retrieval pipeline was evaluated using a 15-question test dataset.
 | Paper Precision@5 | 89.33% |
 
 | Mean Keyword Coverage | 89% |
-
-
-
 These are results from the project's custom paper-level retrieval evaluation.
 
-
-
 ## Future Improvements
-
-
-
 - Complete full RAGAS evaluation.
 
 - Improve research-paper comparison capabilities.
@@ -322,20 +197,10 @@ These are results from the project's custom paper-level retrieval evaluation.
 
 - Improve evaluation with passage-level ground-truth annotations.
 
-
-
 ## Security
-
-
-
 API keys, virtual environments, local databases, research PDFs, and local evaluation datasets are excluded through `.gitignore`.
 
-
-
 ## Author
-
-
-
 Developed as a Generative AI and Retrieval-Augmented Generation portfolio project.
 
 
