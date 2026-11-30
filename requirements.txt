@@ -1,0 +1,16 @@
+﻿
+langchain==0.3.14
+langchain-community
+langchain-groq==0.2.3
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
+pymupdf
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+rank-bm25
+ragas

@@ -1,0 +1,36 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+.venv_ragas/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# ChromaDB and local databases
+data/chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Research paper PDFs (avoid redistributing copyrighted papers)
+data/papers/*.pdf
+
+# Local RAGAS datasets and evaluation outputs
+ragas_test_data*.json
+backend/evaluation/ragas_test_data*.json
+backend/evaluation/*results*.json
+
+# Logs
+*.log
+
+# Generated evaluation reports
+backend/evaluation/ragas_evaluation*.json
