@@ -77,48 +77,42 @@ The Advanced Research Paper Assistant allows users to ask natural-language quest
 9. Return answers with source and page citations.
 
 ## Project Structure
-Advance\_Research\_paper/
- backend/
-
-â”‚   â”œâ”€â”€ main.py
-
-â”‚   â”œâ”€â”€ rag/
-
-â”‚   â”‚   â”œâ”€â”€ ingestion.py
-
-â”‚   â”‚   â”œâ”€â”€ chunking.py
-
-â”‚   â”‚   â”œâ”€â”€ embeddings.py
-
-â”‚   â”‚   â”œâ”€â”€ vectorstore.py
-
-â”‚   â”‚   â”œâ”€â”€ retrieval.py
-
-â”‚   â”‚   â”œâ”€â”€ hybrid\_search.py
-
-â”‚   â”‚   â”œâ”€â”€ reranking.py
-
-â”‚   â”‚   â”œâ”€â”€ generation.py
-
-â”‚   â”‚   â””â”€â”€ comparison.py
-
-â”‚   â””â”€â”€ evaluation/
-
-â”œâ”€â”€ frontend/
-
-â”‚   â””â”€â”€ app.py
-
-â”œâ”€â”€ data/
-
-â”‚   â”œâ”€â”€ papers/
-
-â”‚   â””â”€â”€ chroma\_db/
-
-â”œâ”€â”€ tests/
-
-â”œâ”€â”€ requirements.txt
-
-â””â”€â”€ .gitignore
+```text
+Advance_Research_paper/
+|
+|-- backend/
+|   |
+|   |-- rag/
+|   |   |-- chunking.py
+|   |   |-- comparison.py
+|   |   |-- embeddings.py
+|   |   |-- generation.py
+|   |   |-- hybrid_search.py
+|   |   |-- ingestion.py
+|   |   |-- reranking.py
+|   |   |-- retrieval.py
+|   |   |-- vectorstore.py
+|   |
+|   |-- evaluation/
+|   |   |-- answer_evaluation.py
+|   |   |-- evaluate.py
+|   |   |-- prepare_ragas_data.py
+|   |   |-- ragas_embeddings.py
+|   |   |-- ragas_evaluate.py
+|   |
+|   |-- main.py
+|
+|-- frontend/
+|   |-- app.py
+|
+|-- data/
+|   |-- papers/
+|   |-- chroma_db/
+|
+|-- requirements.txt
+|-- .env
+|-- .gitignore
+|-- README.md
 
 ## Installation
 
