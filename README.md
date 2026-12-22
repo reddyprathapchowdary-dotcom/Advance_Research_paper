@@ -231,33 +231,7 @@ data/papers/
 
 ```
 
-
-
-### 6. Run the FastAPI backend
-
-
-
-```bash
-
-python -m uvicorn backend.main:app --reload
-
-```
-
-
-
-API documentation:
-
-
-
-```text
-
-http://127.0.0.1:8000/docs
-
-```
-
-
-
-### 7. Run the Streamlit frontend
+### 6. Run the Streamlit frontend
 
 
 
